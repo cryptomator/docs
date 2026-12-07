@@ -66,7 +66,7 @@ const config: Config = {
         'data-website-id': process.env.NODE_ENV === 'development' || process.env.SITE_URL
           ? 'cdd42f46-583d-4463-9ab2-8adcfe989c21' // Local development / Staging
           : '2df416f9-7a9c-4e58-9a45-7106f7e0a139', // Production
-        integrity: 'sha384-ZMxgpYfO/phGz4GiYTIZhcauuGKTb2onmOB5gsiigjmBR38DGAmIna5J1Y/dM/13',
+        integrity: 'sha384-+H+S8+IXyIdeFwBwUTznPUVuSEJt013iJV58K+BGWyDH6mYOXHjf8vcN8xS+4Atg',
         crossorigin: 'anonymous',
         defer: 'defer',
       },
@@ -78,7 +78,7 @@ const config: Config = {
         'data-website-id': process.env.NODE_ENV === 'development' || process.env.SITE_URL
           ? 'cdd42f46-583d-4463-9ab2-8adcfe989c21' // Local development / Staging
           : '2df416f9-7a9c-4e58-9a45-7106f7e0a139', // Production
-        integrity: 'sha384-RFbJB7wXp6wvtb7Yj7euqgFcWmpCYnwbQM8RHA4TiyV8qukjCB/YV9blThgO/M5Z',
+        integrity: 'sha384-ZMYh11D3vombFceQuGRgemQEPEb6juB0gU4GhjYAoRbpZVWQzA2weQ6Ztb5nLavb',
         crossorigin: 'anonymous',
         defer: 'defer',
       },
