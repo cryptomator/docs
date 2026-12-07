@@ -186,9 +186,17 @@ After reproducing the problem, you can disable the `Debug mode` again and `Send 
 
 ## Advanced Settings {/* #advanced-settings */}
 
+### Workaround Opening Microsoft Files {/* #workaround-opening-microsoft-files */}
+
+With this setting enabled, files are opened in Microsoft applications with write permission.
+
+Due to a bug in Microsoft apps, the file to be edited must be shared with these apps in a public media folder on the device. After Cryptomator is resumed, the publicly accessible file is deleted again but Cryptomator cannot influence what has happened to this file in the meantime. If its changes can't be saved to the vault, the file stays there until Cryptomator is started again a few hours later. Make sure that you are aware of this behavior when activating this option. This will only apply to Microsoft file types.
+
+The workaround applies to files you open from within Cryptomator. Unlike with other apps, changes made in a Microsoft app are only saved to the vault once you return to Cryptomator.
+
 ### Keep Unlocked {/* #keep-unlocked */}
 
-With this setting enabled, all vaults remain unlocked while a file is opened by a third-party application.
+With this setting enabled, all vaults remain unlocked while a file is opened by a third-party application, which can be useful in combination with the "Workaround Opening Microsoft Files".
 
 ### Accelerate Unlock {/* #accelerate-unlock */}
 
