@@ -62,9 +62,12 @@ Basically, you have the whole Unicode for choosing a password including non-prin
   <Image src="/img/android/create-new-vault-7-set-password.png" alt="How to create a new vault with Android" width="1080" height="2220" />
 </MobileGrid>
 
+Choose a [good password](/docs/security/best-practices.mdx#good-passwords).
+
 :::warning
-You have to remember this password at all times because there is **no way to access your data if you forget your password**.
-Choose a [good password](/docs/security/best-practices.mdx#good-passwords) to make your data secure.
+Keep your vault password and [recovery key](#show-recovery-key) somewhere safe.
+If you forget your password, you can reset it with your recovery key.
+Without either one, Cryptomator Support cannot restore access to your vault.
 :::
 
 After you have confirmed your password, the vault is created.
@@ -74,6 +77,15 @@ You will find it now on the start page of your Cryptomator app, where you can op
   <Image src="/img/android/create-new-vault-8-creating-vault.png" alt="How to create a new vault with Android" width="1080" height="2220" />
   <Image src="/img/android/create-new-vault-9-finish.png" alt="How to create a new vault with Android" width="1080" height="2220" />
 </MobileGrid>
+
+## Show Recovery Key {/* #show-recovery-key */}
+
+Cryptomator shows the recovery key when you create a password-protected vault.
+To show it for an existing vault, tap the arrow next to the vault, choose *Show recovery key*, and enter the current vault password.
+
+To save the recovery key, tap *Copy* and paste it into a password manager, or keep a secure paper copy.
+Keep it as safe as your password and don't share it.
+If you forget the password, you can [reset it in Cryptomator Desktop](../desktop/password-and-recovery-key.mdx#reset-password) with the recovery key you saved earlier.
 
 ## Add Existing Vaults {/* #add-existing-vaults */}
 
@@ -157,10 +169,7 @@ Basically, you have the whole Unicode for choosing a password including non-prin
   <Image src="/img/android/change-password-vault-2-change-password.png" alt="How to change a vault password with Android" width="1080" height="2220" />
 </MobileGrid>
 
-:::warning
-You have to remember this password at all times because there is **no way to access your data if you forget your password**.
-Choose a [good password](/docs/security/best-practices.mdx#good-passwords) to make your data secure.
-:::
+If you forgot the current password, see the [recovery key instructions](#show-recovery-key).
 
 Start the process using the `CHANGE PASSWORD` button.
 
