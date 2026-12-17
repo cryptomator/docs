@@ -18,6 +18,7 @@ minimumReleaseAge: 4320
 overrides:
   copy-webpack-plugin: 14.0.0
   css-minimizer-webpack-plugin: 8.0.0
+  css-what: ^8.1.0
   body-parser: ^1.20.9
   brace-expansion: ^1.1.21
   fast-uri: ^3.1.9

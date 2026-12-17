@@ -2,7 +2,7 @@
   "name": "docs",
   "version": "0.0.0",
   "private": true,
-  "packageManager": "pnpm@12.26.0",
+  "packageManager": "pnpm@12.29.0",
   "scripts": {
     "preinstall": "node scripts/check-pm.js",
     "docusaurus": "docusaurus",
@@ -49,6 +49,6 @@
     ]
   },
   "engines": {
-    "node": ">=20.0"
+    "node": ">=20.19.0"
   }
 }
