@@ -4,6 +4,13 @@ import { themes as prismThemes } from 'prism-react-renderer';
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
+const productionUrl = 'https://docs.cryptomator.org';
+
+// CI sets SITE_URL for every build, so an unset value means a local build, which must not count as production traffic.
+const umamiWebsiteId = process.env.SITE_URL === productionUrl
+  ? '2df416f9-7a9c-4e58-9a45-7106f7e0a139' // Production
+  : 'cdd42f46-583d-4463-9ab2-8adcfe989c21'; // Local development / Staging
+
 const config: Config = {
   title: 'Cryptomator Documentation',
   tagline: 'Protect your privacy in any cloud',
@@ -15,7 +22,7 @@ const config: Config = {
     faster: true,
   },
 
-  url: process.env.SITE_URL || 'https://docs.cryptomator.org',
+  url: process.env.SITE_URL || productionUrl,
   baseUrl: '/',
 
   // GitHub pages deployment config.
@@ -63,9 +70,7 @@ const config: Config = {
       tagName: 'script',
       attributes: {
         src: 'https://umami.skymatic.de/script.js',
-        'data-website-id': process.env.NODE_ENV === 'development' || process.env.SITE_URL
-          ? 'cdd42f46-583d-4463-9ab2-8adcfe989c21' // Local development / Staging
-          : '2df416f9-7a9c-4e58-9a45-7106f7e0a139', // Production
+        'data-website-id': umamiWebsiteId,
         integrity: 'sha384-+H+S8+IXyIdeFwBwUTznPUVuSEJt013iJV58K+BGWyDH6mYOXHjf8vcN8xS+4Atg',
         crossorigin: 'anonymous',
         defer: 'defer',
@@ -75,9 +80,7 @@ const config: Config = {
       tagName: 'script',
       attributes: {
         src: 'https://umami.skymatic.de/recorder.js',
-        'data-website-id': process.env.NODE_ENV === 'development' || process.env.SITE_URL
-          ? 'cdd42f46-583d-4463-9ab2-8adcfe989c21' // Local development / Staging
-          : '2df416f9-7a9c-4e58-9a45-7106f7e0a139', // Production
+        'data-website-id': umamiWebsiteId,
         integrity: 'sha384-ZMYh11D3vombFceQuGRgemQEPEb6juB0gU4GhjYAoRbpZVWQzA2weQ6Ztb5nLavb',
         crossorigin: 'anonymous',
         defer: 'defer',
