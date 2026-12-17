@@ -26,6 +26,12 @@ To resolve this:
 3. Ensure your cloud provider has WebDAV enabled (some require enabling it in account settings)
 4. If using 2FA, you might need to generate an app-specific password for WebDAV access
 
+## S3 {/* #s3 */}
+
+When adding a vault, choose your provider by name. If you haven't set it up yet, look under **S3 Services**. Enter the details shown in the app, such as your access key, secret key, existing bucket, and region.
+
+If your provider isn't listed, choose **S3** and enter the endpoint URL and region yourself. If your server only accepts the bucket in the URL path, as some MinIO, Garage, or Ceph setups do, turn on **Force Path-Style Access**.
+
 ## Other File Provider {/* #other-file-provider */}
 
 This option allows you to add a vault from any supported [file provider](https://developer.apple.com/documentation/fileprovider/). Default implementations by Apple are iCloud Drive and On My iPhone/iPad. Inside the Files app, you can also add custom connections to SMB-compatible servers.
