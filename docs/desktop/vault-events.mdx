@@ -23,11 +23,11 @@ The event view displays events from all vaults, with the newest events at the to
 
 Each vault event shows a title, the number of occurrences in brackets, an affected file path, and a timestamp. Hover over any event to reveal a context menu with event-specific actions, such as revealing affected files in your file manager.
 
-When a vault is locked, its events are anonymized for security. Unlock the vault to view detailed event information.
+When a vault is locked, its events are anonymized for security. Only the title of a [Changes Not Saved Event](#changes-not-saved-event) stays visible, without the file name. Unlock the vault to view detailed event information.
 
 ## Event Types {/* #event-types */}
 
-Cryptomator generates five types of vault events. Understanding these events helps you maintain vault health and resolve issues quickly.
+Cryptomator generates several types of vault events. Understanding these events helps you maintain vault health and resolve issues quickly.
 
 ### Decryption Failed Event {/* #decryption-failed-event */}
 
@@ -66,6 +66,28 @@ Cryptomator encounters a filename conflict but fails to automatically resolve it
 
 **What to do:**
 Manual intervention is required. Check file permissions, retry, or free up space in the target directory. Afterward, start the conflict resolution again by listing the decrypted directory.
+
+### Changes Not Saved Event {/* #changes-not-saved-event */}
+
+Cryptomator refused to save changes to an open file, because its encrypted file was changed outside of the unlocked vault in the meantime. This protects the other version from being overwritten. The event is available since version 1.20.0.
+
+**When it occurs:**
+- A sync client or another device changed the encrypted file while the file was open
+- An app then tried to save its changes to that file
+
+**What to do:**
+Keep your app open and save a copy of the file under a new name. Then reopen the original file and manually merge any necessary changes. Saves made before the event may already be in the file.
+
+### File in Use Event {/* #file-in-use-event */}
+
+You tried to edit, move, or delete a file that is marked as in use by another user or device. This event only occurs with Cryptomator Hub vaults.
+
+**When it occurs:**
+- Another user or device has the file open for editing
+- The file was closed, but its use status has not been cleared yet
+
+**What to do:**
+Ask the person using the file whether they are still editing it, and wait until they are finished. For what to do if the file is still marked as in use afterward, see [Files in Use](files-in-use.mdx#what-you-can-do).
 
 ### Broken File Node Event {/* #broken-file-node-event */}
 
